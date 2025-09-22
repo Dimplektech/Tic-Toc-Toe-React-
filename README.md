@@ -24,7 +24,7 @@ A modern, interactive Tic-Tac-Toe game built with React and Vite. Features playe
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repository-url>
+   git clone <https://github.com/Dimplektech/Tic-Toc-Toe-React->
    cd 07-tic-tac-toe-starting-project
    ```
 
@@ -48,7 +48,7 @@ A modern, interactive Tic-Tac-Toe game built with React and Vite. Features playe
 3. **Edit Player Names**: Click the "Edit" button next to any player name to customize it
 4. **Win the Game**: Get three of your symbols in a row (horizontally, vertically, or diagonally)
 5. **Game Over**: The game ends when someone wins or all squares are filled (draw)
-6. **Restart**: Click "Rematch!" to start a new game
+6. **Restart**: Click "Restart!" to start a new game
 
 ## 🏗️ Project Structure
 
@@ -107,9 +107,7 @@ The game implements several key algorithms:
 ## 📝 Available Scripts
 
 - `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint for code quality
+
 
 ## 🔧 Configuration
 
@@ -128,14 +126,6 @@ Potential features to add:
 - [ ] Different board sizes (4x4, 5x5)
 - [ ] Online multiplayer functionality
 - [ ] Game themes and customization
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ## 📄 License
 
